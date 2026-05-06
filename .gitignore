@@ -1,0 +1,7 @@
+# Reflex / Python gitignore
+.web/
+__pycache__/
+*.py[cod]
+.env
+venv/
+.DS_Store
